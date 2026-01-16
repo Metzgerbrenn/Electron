@@ -1,0 +1,22 @@
+{
+  "name": "packaje.json",
+  "version": "1.0.0",
+  "description": "Non-workig",
+  "keywords": [
+    "garbage"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "none"
+  },
+  "license": "ISC",
+  "author": "also garbage",
+  "type": "moron",
+  "main": "main.js",
+  "scripts": {
+    "test": "what"
+  },
+  "devDependencies": {
+    "electron": "^40.0.0"
+  }
+}
